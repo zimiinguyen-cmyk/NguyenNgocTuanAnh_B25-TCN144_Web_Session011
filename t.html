@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bún Chả Hà Nội</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff7ec;
+}
+
+header{
+    background:#fff;
+    padding:15px 60px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#f26b38;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#555;
+}
+
+.btn-header{
+    background:#f26b38;
+    color:#fff;
+    padding:10px 22px;
+    border-radius:25px;
+    text-decoration:none;
+}
+
+.hero{
+    height:520px;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("banner.jpg") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#fff;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+    font-family:"Times New Roman", serif;
+}
+
+.hero p{
+    max-width:700px;
+    margin:0 auto 30px;
+    line-height:1.6;
+    font-size:18px;
+}
+
+.btn-hero{
+    background:#f26b38;
+    color:#fff;
+    padding:14px 30px;
+    border-radius:30px;
+    text-decoration:none;
+}
+
+.section-title{
+    text-align:center;
+    font-size:34px;
+    color:#f26b38;
+    margin:60px 0;
+    font-family:"Times New Roman", serif;
+}
+
+.featured{
+    padding:0 80px 80px;
+}
+
+.featured-list{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.food-card{
+    width:300px;
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.food-card:hover{
+    transform:translateY(-8px);
+}
+
+.food-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.food-info{
+    padding:20px;
+}
+
+.food-info h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#f26b38;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.food-info p{
+    font-size:14px;
+    color:#777;
+    line-height:1.5;
+}
+
+.menu{
+    padding:0 120px 100px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.menu-item{
+    background:#fff;
+    padding:18px 22px;
+    border-radius:14px;
+    display:flex;
+    justify-content:space-between;
+    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+
+.menu-item span{
+    color:#f26b38;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍜 Bún Chả Hà Nội</div>
+    <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#">Menu</a>
+        <a href="#">Đặt bàn</a>
+        <a href="#">Liên hệ</a>
+    </nav>
+    <a href="#" class="btn-header">Đặt bàn ngay</a>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Hương Vị Hà Nội Xưa</h1>
+        <p>
+            Bún chả nướng than hoa, nước chấm gia truyền,
+            rau sống tươi sạch mỗi ngày. Không gian ấm cúng như ở nhà.
+        </p>
+        <a href="#" class="btn-hero">Đặt bàn hôm nay</a>
+    </div>
+</section>
+
+<h2 class="section-title">Món Nổi Bật</h2>
+
+<section class="featured">
+    <div class="featured-list">
+
+        <div class="food-card">
+            <img src="buncha.jpg">
+            <div class="food-info">
+                <h3>Bún Chả Đặc Biệt</h3>
+                <div class="price">95.000đ</div>
+                <p>Chả nướng than hoa thơm lừng, thịt mềm, nước chấm đậm vị.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="nem.jpg">
+            <div class="food-info">
+                <h3>Nem Hà Nội</h3>
+                <div class="price">60.000đ / 4 cái</div>
+                <p>Nem rán giòn tan, nhân thịt, mộc nhĩ, bún tàu.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="pho.jpg">
+            <div class="food-info">
+                <h3>Phở Bò Tái</h3>
+                <div class="price">85.000đ</div>
+                <p>Nước dùng ninh 12 tiếng, thịt bò tươi tái.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<h2 class="section-title">Thực Đơn</h2>
+
+<section class="menu">
+    <div class="menu-grid">
+        <div class="menu-item">Bún chả thường <span>75.000đ</span></div>
+        <div class="menu-item">Bún chả đặc biệt <span>95.000đ</span></div>
+        <div class="menu-item">Phở bò tái nạm <span>85.000đ</span></div>
+
+        <div class="menu-item">Phở gà <span>80.000đ</span></div>
+        <div class="menu-item">Nem Hà Nội (4 cái) <span>60.000đ</span></div>
+        <div class="menu-item">Trà đá <span>10.000đ</span></div>
+
+        <div class="menu-item">Coca / Pepsi <span>20.000đ</span></div>
+        <div class="menu-item">Bia hơi Hà Nội <span>25.000đ</span></div>
+    </div>
+</section>
+
+</body>
+</html>
